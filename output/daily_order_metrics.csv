@@ -1,0 +1,4 @@
+order_date,orders_placed,orders_delivered,orders_canceled,avg_minutes_to_deliver
+2025-10-01,208,196,12,68.1
+2025-10-02,213,202,11,65.5
+2025-10-03,204,174,13,67.4
