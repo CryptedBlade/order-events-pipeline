@@ -190,6 +190,6 @@ New to this? Start with [GUIDE.md](GUIDE.md).
 **Harshvardhan Singh**
 B.Tech, Electronics & Computer Engineering
 
-[GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.lovable.app)
+[GitHub](https://github.com/CryptedBlade) · [LinkedIn](https://linkedin.com/in/harshhhhhh) · [Portfolio](https://harshhhhhdata.pages.dev)
 
 Brief and data: [Data Career School](https://www.datacareerschool.com/datalabs/order-events-pipeline)
